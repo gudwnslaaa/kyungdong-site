@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>경동종합설비인테리어 | 성남 태평동 설비·인테리어</title>
 <meta name="description" content="성남 수정구 태평동 경동종합설비인테리어. 보일러·배관·누수부터 욕실·주방 리모델링까지 경기도 전 지역 직접 시공합니다. 상담 010-5348-5580, 031-749-6253">
+<link rel="canonical" href="https://kyungdong-site.gudwnslaaa.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="경동종합설비인테리어 | 성남 태평동 설비·인테리어">
+<meta property="og:description" content="보일러·배관·누수부터 욕실·주방 리모델링까지 경기도 전 지역 직접 시공합니다.">
+<meta property="og:url" content="https://kyungdong-site.gudwnslaaa.workers.dev/">
+<meta property="og:image" content="https://kyungdong-site.gudwnslaaa.workers.dev/img/kd_01.jpg">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"경동종합설비인테리어","url":"https://kyungdong-site.gudwnslaaa.workers.dev/","image":"https://kyungdong-site.gudwnslaaa.workers.dev/img/kd_01.jpg","telephone":["+82-10-5348-5580","+82-31-749-6253"],"address":{"@type":"PostalAddress","streetAddress":"탄리로 139","addressLocality":"성남시 수정구","addressRegion":"경기도","addressCountry":"KR"},"areaServed":{"@type":"AdministrativeArea","name":"경기도"},"description":"성남 태평동 설비·인테리어 업체. 보일러·배관·누수·욕실·주방 리모델링, 경기도 전 지역 직접 시공.","sameAs":["https://map.naver.com/p/entry/place/98926765","https://blog.naver.com/gudwnslb"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800;900&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
@@ -107,6 +117,16 @@
   @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
   @media(max-width:480px){.steps{grid-template-columns:1fr}}
 
+  /* guide */
+  #guide{word-break:keep-all}
+  .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+  .g-card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;transition:border-color .2s,transform .2s}
+  .g-card:hover{border-color:var(--copper);transform:translateY(-3px)}
+  .g-card h3{font-size:17.5px;font-weight:800;line-height:1.45}
+  .g-card .more{font-size:14px;font-weight:700;color:var(--copper)}
+  @media(max-width:860px){.g-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g-grid{grid-template-columns:1fr}}
+
   /* contact */
   .contact{background:var(--paper-2)}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
@@ -160,6 +180,7 @@
       <a href="#services">시공 분야</a>
       <a href="#works">시공 사례</a>
       <a href="#process">진행 과정</a>
+      <a href="/guide/">설비 가이드</a>
       <a href="#contact">오시는 길</a>
     </nav>
     <a class="nav-call" href="tel:01053485580">010-5348-5580</a>
@@ -276,6 +297,23 @@
         <div class="step"><h3>시공</h3><p>약속한 날짜에 시작해서 약속한 범위대로 진행합니다.</p></div>
         <div class="step"><h3>마무리 점검</h3><p>끝난 뒤 함께 확인하고, 이후 문제가 생기면 바로 연락 주세요.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section id="guide" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">GUIDE</div>
+      <h2 class="sec-title">집 설비, 이럴 땐 이렇게</h2>
+      <p class="sec-sub">현장에서 자주 받는 질문을 정리했습니다. 직접 확인해 볼 것과 전문가를 불러야 할 때를 구분해 두었습니다.</p>
+      <div class="g-grid">
+        <a class="g-card" href="/guide/freeze-prevention/"><h3>겨울철 수도·보일러 동파 예방법과 얼었을 때 대처법</h3><span class="more">읽어 보기 →</span></a>
+        <a class="g-card" href="/guide/boiler-replacement/"><h3>보일러 교체 시기, 이런 증상이 보이면 점검받으세요</h3><span class="more">읽어 보기 →</span></a>
+        <a class="g-card" href="/guide/boiler-not-working/"><h3>보일러가 갑자기 안 될 때, 기사 부르기 전 확인할 5가지</h3><span class="more">읽어 보기 →</span></a>
+        <a class="g-card" href="/guide/leak-check/"><h3>우리 집 누수 확인하는 법: 수도 계량기로 1분 만에 점검</h3><span class="more">읽어 보기 →</span></a>
+        <a class="g-card" href="/guide/bathroom-remodel/"><h3>욕실 리모델링 순서와 꼭 챙겨야 할 체크포인트</h3><span class="more">읽어 보기 →</span></a>
+        <a class="g-card" href="/guide/drain-clog/"><h3>싱크대·세면대·욕실 배수구 막힘, 직접 뚫는 법과 부를 때</h3><span class="more">읽어 보기 →</span></a>
+      </div>
+      <p style="margin-top:18px;font-weight:600;color:var(--copper)"><a href="/guide/">설비 가이드 전체 보기 →</a></p>
     </div>
   </section>
 
